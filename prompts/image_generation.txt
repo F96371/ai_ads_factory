@@ -1,0 +1,73 @@
+=== AI IMAGE PROMPT GENERATION ===
+
+SYSTEM:
+{system_role_image_prompt}
+
+INPUT VARIABLES:
+- country: {country}
+- language: {language}
+- style: {creative_style}
+- color_theme: {color_theme}
+- job_title: {job_title}
+- salary_display: {salary_display}
+- cta_text: {cta_text}
+- benefits: [{benefit_list}]
+
+TASK:
+Generate a detailed image generation prompt for Gemini/Imagen to create a TikTok recruitment poster.
+
+OUTPUT FORMAT:
+```
+[STYLE DESCRIPTION]
+[BACKGROUND]
+[LAYOUT]
+[TYPOGRAPHY]
+[ELEMENTS TO INCLUDE]
+[COLOR PALETTE]
+[COMPOSITION NOTES]
+[TEXT PLACEMENT]
+[TECHNICAL PARAMS]
+```
+
+TECHNICAL REQUIREMENTS:
+- Platform: TikTok
+- Aspect Ratio: 9:16 (1080x1920)
+- Format: PNG
+- Mobile-first composition
+- Text-safe zones: top 10% and bottom 10% reserved
+- Readable on small screens
+
+COLOR THEME FOR {country}:
+{color_theme}
+
+STYLE PARAMETERS:
+{style_parameters}
+
+GENERATION PROMPT EXAMPLE:
+---
+Generate a 9:16 TikTok recruitment poster.
+
+Country: Switzerland
+Style: Official HR announcement
+Color theme: Red (#FF0000) and White (#FFFFFF)
+Language: German
+Typography: Bold clean sans-serif, headline 72pt, body 28pt
+
+Background: Pure white (#FFFFFF)
+Layout: Centered, top to bottom flow
+
+Elements:
+1. Top: Small Swiss flag icon + "Offizielle Stellenausschreibung" in grey
+2. Center-Top: "Video-Bewerter" in bold black, 56pt
+3. Center: Large red box with "CHF 25/Stunde" in white 64pt bold
+4. Center-Bottom: Bullet benefits in dark grey 28pt
+   • Flexible Arbeitszeiten
+   • Remote Arbeit
+   • Keine Erfahrung nötig
+5. Bottom: Red rounded button "JETZT BEWERBEN" in white 32pt bold
+6. Footer: WhatsApp icon + link in small grey text
+
+Composition: Clean corporate aesthetic, generous white space, high trust feel
+No photographs, no people, pure typographic design
+Mobile-first: all text readable at arm's length
+---

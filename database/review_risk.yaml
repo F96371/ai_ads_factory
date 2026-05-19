@@ -1,0 +1,130 @@
+# Review Risk & Compliance Database
+# TikTok ad review is probabilistic — manage risk levels by controlling wording
+
+# --- Risk Levels ---
+risk_levels:
+  safe:
+    description: "Very low rejection probability. Conservative wording, no claims."
+    rejection_rate_estimate: "< 5%"
+    use_when: "Scaling proven creatives, protecting winning accounts"
+    characteristics:
+      - No income claims
+      - No urgency
+      - No misleading statements
+      - Corporate tone
+      - Factual only
+
+  medium:
+    description: "Moderate risk. Some persuasive language, conservative income hints."
+    rejection_rate_estimate: "5-15%"
+    use_when: "Normal testing, standard campaigns"
+    characteristics:
+      - Soft income suggestions
+      - Mild urgency
+      - Standard benefits
+      - Professional tone
+
+  aggressive:
+    description: "Higher risk. Strong hooks, income focus, urgency elements."
+    rejection_rate_estimate: "15-40%"
+    use_when: "Aggressive testing, disposable accounts"
+    characteristics:
+      - Direct income claims
+      - Urgency phrases
+      - Strong CTAs
+      - Bold promises
+
+  extreme:
+    description: "Very high risk. Maximum conversion intent, likely rejections."
+    rejection_rate_estimate: "> 40%"
+    use_when: "Burner accounts only, short-term blitz testing"
+    characteristics:
+      - Extreme income claims
+      - Get-rich framing
+      - High pressure urgency
+      - Aggressive language
+
+# --- Phrase Rewrite Mappings ---
+# Left = risky phrase, Right = safe alternative
+rewrite_map:
+  english:
+    "Earn money fast": "Flexible earning opportunities"
+    "Get rich": "Increase your income"
+    "Make money online": "Work remotely"
+    "High salary": "Competitive compensation"
+    "Get paid today": "Regular payments"
+    "No work required": "Simple tasks"
+    "Easy money": "Flexible income"
+    "Guaranteed income": "Consistent earning potential"
+    "Quick cash": "Fast payouts"
+    "Free money": "Earn income"
+    "Get paid instantly": "Regular payouts"
+    "Unlimited earnings": "Performance-based income"
+    "Make $$$": "Earn income"
+    "Get rich quick": "Build income over time"
+    "Passive income": "Flexible earning model"
+
+  german:
+    "Verdiene schnell Geld": "Flexible Verdienstmöglichkeiten"
+    "Werde reich": "Steigere dein Einkommen"
+    "Hohes Gehalt": "Wettbewerbsfähige Vergütung"
+    "Garantiertes Einkommen": "Konsistentes Verdienstpotenzial"
+    "Schnelles Geld": "Schnelle Auszahlungen"
+    "Gratis Geld": "Einkommen verdienen"
+
+  french:
+    "Gagnez de l'argent rapidement": "Opportunités de revenus flexibles"
+    "Devenez riche": "Augmentez vos revenus"
+    "Salaire élevé": "Rémunération compétitive"
+    "Argent facile": "Revenus flexibles"
+
+  portuguese:
+    "Ganhe dinheiro rápido": "Oportunidades de renda flexíveis"
+    "Fique rico": "Aumente sua renda"
+    "Salário alto": "Remuneração competitiva"
+    "Dinheiro fácil": "Renda flexível"
+
+  spanish:
+    "Gana dinero rápido": "Oportunidades de ingresos flexibles"
+    "Hazte rico": "Aumenta tus ingresos"
+    "Salario alto": "Compensación competitiva"
+    "Dinero fácil": "Ingresos flexibles"
+
+# --- Forbidden Words (Auto-Reject Risk) ---
+forbidden_words:
+  english:
+    - "guaranteed"
+    - "get rich"
+    - "free money"
+    - "no effort"
+    - "passive income"
+    - "quit your job"
+    - "become a millionaire"
+    - "secret method"
+    - "loophole"
+    - "hack the system"
+
+  german:
+    - "garantiert"
+    - "werde reich"
+    - "gratis Geld"
+    - "kein Aufwand"
+    - "passives Einkommen"
+    - "kündige deinen Job"
+    - "werde Millionär"
+
+  french:
+    - "garanti"
+    - "devenez riche"
+    - "argent gratuit"
+    - "sans effort"
+    - "revenu passif"
+
+# --- Review Survival Strategies ---
+survival_strategies:
+  rotate_accounts: "Distribute uploads across multiple ad accounts"
+  stagger_upload: "Space uploads by hours, not minutes"
+  safe_first: "Upload safe versions first, then escalate"
+  clone_winners: "If a creative survives 48h, clone it with minor variations"
+  kill_fast: "Rejected creative patterns → stop the pattern immediately"
+  account_recovery: "If account gets restricted, pause all uploads for 24h"

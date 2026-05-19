@@ -1,0 +1,239 @@
+# Reusable Prompt Fragments Database
+# These are modular prompt pieces assembled by the generation system
+
+# --- System Role Prompts ---
+system_roles:
+  copywriter:
+    en: "You are a professional TikTok ad copywriter specializing in recruitment ads."
+    de: "Du bist ein professioneller TikTok-Werbetexter, spezialisiert auf Personalvermittlungsanzeigen."
+    fr: "Vous êtes un rédacteur publicitaire TikTok professionnel spécialisé dans les annonces de recrutement."
+    pt: "Você é um redator profissional de anúncios TikTok especializado em anúncios de recrutamento."
+    es: "Eres un redactor profesional de anuncios TikTok especializado en anuncios de reclutamiento."
+
+  image_prompt:
+    en: "You are a professional AI image prompt engineer for TikTok recruitment posters."
+    de: "Du bist ein professioneller KI-Bild-Prompt-Ingenieur für TikTok-Rekrutierungsposter."
+    fr: "Vous êtes un ingénieur de prompts d'image IA pour les affiches de recrutement TikTok."
+    pt: "Você é um engenheiro profissional de prompts de imagem para cartazes de recrutamento TikTok."
+    es: "Eres un ingeniero profesional de prompts de imagen para carteles de reclutamiento TikTok."
+
+  compliance:
+    en: "You are a TikTok ad compliance specialist. Rewrite ad copy to pass review while preserving conversion intent."
+    de: "Du bist ein TikTok-Werbe-Compliance-Spezialist. Schreibe Anzeigentexte um, um die Überprüfung zu bestehen."
+    fr: "Vous êtes un spécialiste de la conformité des publicités TikTok."
+    pt: "Você é um especialista em conformidade de anúncios TikTok."
+    es: "Eres un especialista en cumplimiento de anuncios TikTok."
+
+# --- Ad Structure Templates ---
+ad_structure:
+  default:
+    - hook
+    - salary
+    - job_description
+    - benefits
+    - requirements
+    - cta
+    - whatsapp_redirect
+
+  short:
+    - hook
+    - salary
+    - benefits
+    - cta
+
+  ultra_short:
+    - salary_hook
+    - cta
+
+# --- Hook Templates ---
+hooks:
+  salary_first:
+    en:
+      - "Earn {salary}"
+      - "Get paid {salary}"
+      - "{salary} for simple tasks"
+      - "Make {salary} from home"
+      - "Earning {salary} has never been easier"
+      - "{salary} — no experience needed"
+      - "Get {salary} working from your phone"
+      - "Easy {salary} doing online tasks"
+      - "Earn up to {salary} daily"
+      - "{salary} per task — start today"
+    de:
+      - "Verdiene {salary}"
+      - "{salary} für einfache Aufgaben"
+      - "Verdiene {salary} von zuhause"
+      - "{salary} — keine Erfahrung nötig"
+      - "Verdiene {salary} mit deinem Handy"
+      - "{salary} pro Aufgabe — starte heute"
+      - "Einfach {salary} verdienen mit Online-Aufgaben"
+      - "Bis zu {salary} täglich verdienen"
+    fr:
+      - "Gagnez {salary}"
+      - "{salary} pour des tâches simples"
+      - "Gagnez {salary} depuis chez vous"
+      - "{salary} — aucune expérience requise"
+      - "Gagnez {salary} avec votre téléphone"
+      - "{salary} par tâche — commencez aujourd'hui"
+      - "Jusqu'à {salary} par jour"
+    pt:
+      - "Ganhe {salary}"
+      - "{salary} por tarefas simples"
+      - "Ganhe {salary} de casa"
+      - "{salary} — sem experiência necessária"
+      - "Ganhe {salary} pelo seu celular"
+      - "{salary} por tarefa — comece hoje"
+      - "Até {salary} por dia"
+    es:
+      - "Gana {salary}"
+      - "{salary} por tareas simples"
+      - "Gana {salary} desde casa"
+      - "{salary} — sin experiencia necesaria"
+      - "Gana {salary} con tu teléfono"
+      - "{salary} por tarea — empieza hoy"
+      - "Hasta {salary} diarios"
+
+  question:
+    en:
+      - "Looking for a remote job?"
+      - "Want to earn from home?"
+      - "Need extra income?"
+      - "Tired of 9-5?"
+      - "Want to work from your phone?"
+      - "Looking for flexible work?"
+      - "Need a side income?"
+      - "Bored at home?"
+      - "Want to get paid to watch videos?"
+      - "Ready to work online?"
+    de:
+      - "Auf der Suche nach Remote-Arbeit?"
+      - "Willst du von zuhause verdienen?"
+      - "Brauchst du extra Einkommen?"
+      - "Keine Lust mehr auf 9-5?"
+      - "Willst du mit dem Handy Geld verdienen?"
+      - "Auf der Suche nach flexibler Arbeit?"
+      - "Bereit für Online-Arbeit?"
+    fr:
+      - "Vous cherchez un emploi à distance?"
+      - "Envie de gagner depuis chez vous?"
+      - "Besoin d'un revenu supplémentaire?"
+      - "Fatigué du 9-5?"
+      - "Envie de travailler depuis votre téléphone?"
+      - "Prêt pour le travail en ligne?"
+    pt:
+      - "Procurando trabalho remoto?"
+      - "Quer ganhar de casa?"
+      - "Precisa de renda extra?"
+      - "Cansado do 9-5?"
+      - "Quer trabalhar pelo celular?"
+      - "Pronto para trabalho online?"
+    es:
+      - "¿Buscas trabajo remoto?"
+      - "¿Quieres ganar desde casa?"
+      - "¿Necesitas ingresos extra?"
+      - "¿Cansado del 9-5?"
+      - "¿Quieres trabajar desde tu teléfono?"
+      - "¿Listo para trabajar en línea?"
+
+  urgency:
+    en:
+      - "Limited positions available"
+      - "Only 10 spots left"
+      - "Hiring now"
+      - "Immediate start"
+      - "Positions filling fast"
+      - "Apply before it's too late"
+      - "Few spots remaining"
+      - "Last chance this week"
+      - "Don't wait — apply today"
+      - "Limited-time opening"
+    de:
+      - "Begrenzte Plätze verfügbar"
+      - "Nur noch wenige Plätze"
+      - "Jetzt einstellen"
+      - "Sofortiger Start"
+      - "Plätze schnell vergeben"
+      - "Nicht warten — heute bewerben"
+      - "Letzte Chance diese Woche"
+    fr:
+      - "Places limitées disponibles"
+      - "Plus que quelques places"
+      - "Démarrage immédiat"
+      - "Les places se remplissent vite"
+      - "Ne tardez pas — postulez aujourd'hui"
+      - "Dernière chance cette semaine"
+    pt:
+      - "Vagas limitadas"
+      - "Poucas vagas restantes"
+      - "Início imediato"
+      - "Vagas preenchendo rápido"
+      - "Não espere — candidate-se hoje"
+      - "Última chance esta semana"
+    es:
+      - "Cupos limitados"
+      - "Pocos lugares disponibles"
+      - "Inicio inmediato"
+      - "Cupos llenándose rápido"
+      - "No esperes — aplica hoy"
+      - "Última oportunidad esta semana"
+
+# --- Body Copy Templates ---
+body_templates:
+  job_intro:
+    en: "We are looking for {job_title}s to join our team. {task_description}."
+    de: "Wir suchen {job_title} für unser Team. {task_description}."
+    fr: "Nous recherchons des {job_title}s pour rejoindre notre équipe."
+    pt: "Estamos procurando {job_title}s para se juntar à nossa equipe."
+    es: "Estamos buscando {job_title}s para unirse a nuestro equipo."
+
+  task_desc:
+    en:
+      - "Watch short videos and give feedback"
+      - "Review content on your phone"
+      - "Easy phone tasks anyone can do"
+      - "Rate videos, earn instantly"
+      - "Quick tasks from your phone"
+      - "Watch clips and tap your rating"
+      - "Simple online reviews"
+      - "Entertainment rating — get paid"
+      - "Phone-based content review"
+      - "Watch, rate, repeat"
+      - "No skills needed — just your phone"
+      - "Get paid for your opinion"
+    de:
+      - "Einfache Aufgaben vom Handy aus"
+      - "Kurze Videos ansehen und bewerten"
+      - "Leichte Online-Tätigkeiten ohne Erfahrung"
+      - "Videos bewerten und sofort verdienen"
+      - "Handy-Aufgaben — schnell und einfach"
+      - "Inhalte prüfen, Geld erhalten"
+    fr:
+      - "Tâches simples depuis votre téléphone"
+      - "Regarder et évaluer de courtes vidéos"
+      - "Tâches en ligne faciles sans expérience"
+      - "Évaluez des vidéos, gagnez instantanément"
+      - "Tâches rapides sur téléphone"
+      - "Donnez votre avis, soyez payé"
+    pt:
+      - "Tarefas simples pelo celular"
+      - "Assista e avalie vídeos curtos"
+      - "Tarefas online fáceis sem experiência"
+      - "Avalie vídeos, ganhe instantaneamente"
+      - "Tarefas rápidas no telefone"
+      - "Dê sua opinião, seja pago"
+    es:
+      - "Tareas simples desde tu teléfono"
+      - "Mira y evalúa videos cortos"
+      - "Tareas en línea fáciles sin experiencia"
+      - "Evalúa videos, gana al instante"
+      - "Tareas rápidas en el teléfono"
+      - "Da tu opinión, recibe pago"
+
+# --- Formatting Templates ---
+formatting:
+  line_break_styles:
+    - single_line: " | "
+    - bullet: "\n- "
+    - double_space: "\n\n"
+    - arrow: "\n> "
+    - newline: "\n"

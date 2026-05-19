@@ -1,0 +1,75 @@
+=== AI COMPLIANCE REWRITE PROMPT ===
+
+SYSTEM:
+{system_role_compliance}
+
+INPUT:
+Original Copy:
+{original_copy}
+
+Risk Level Target: {target_risk_level}
+Language: {language}
+Country: {country}
+
+TASK:
+Rewrite the given ad copy to match the target risk level.
+
+RISK LEVEL DEFINITIONS:
+
+safe:
+- Remove all income claims
+- Remove urgency
+- Remove superlatives
+- Use corporate/factual tone
+- No "earn", "money", "get paid" framing
+- Replace with "opportunity", "position", "role"
+
+medium:
+- Soft income suggestions OK ("competitive", "attractive")
+- Mild urgency OK ("apply today")
+- Standard benefits OK
+- Professional tone
+
+aggressive:
+- Direct income claims OK
+- Urgency allowed
+- Strong CTAs
+- Bold promises
+- Higher conversion focus
+
+REWRITE RULES:
+1. NEVER change the factual offer (job type, country, platform)
+2. ONLY modify wording, tone, and framing
+3. Map risky phrases using the rewrite_map in review_risk.yaml
+4. Remove ALL forbidden words
+5. Preserve conversion intent — don't make it boring, just compliant
+6. Keep same structure: hook → description → benefits → CTA
+
+OUTPUT FORMAT:
+```yaml
+safe_version:
+  headline: ""
+  body: ""
+  cta: ""
+
+medium_version:
+  headline: ""
+  body: ""
+  cta: ""
+
+aggressive_version:
+  headline: ""
+  body: ""
+  cta: ""
+
+changes_log:
+  - original: ""
+    rewritten: ""
+    reason: ""
+```
+
+EXAMPLE:
+Input: "Earn CHF 30/hour watching videos! Apply now!"
+Output (safe): "Flexible position reviewing video content. Competitive compensation. Apply today."
+Output (medium): "Video Reviewer needed. Attractive hourly rate. Join our team."
+Output (aggressive): "CHF 30/Stunde als Video-Bewerter. Jetzt bewerben!"

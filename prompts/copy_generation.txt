@@ -1,0 +1,69 @@
+=== AI COPY GENERATION PROMPT ===
+
+SYSTEM:
+{system_role_copywriter}
+
+INPUT VARIABLES:
+- country: {country}
+- language: {language}
+- currency: {currency}
+- salary_style: {salary_style}
+- style: {creative_style}
+- offer: {offer_type}
+- risk_level: {risk_level}
+- job_title: {job_title}
+- salary_amount: {salary_amount}
+
+TASK:
+Generate TikTok ad copy in {language} for {country} following the {style} template.
+
+OUTPUT STRUCTURE (YAML):
+```yaml
+headline:
+  primary: ""
+  variant_1: ""
+  variant_2: ""
+
+salary_display:
+  primary: ""
+  bold: ""
+  compact: ""
+
+body_copy:
+  intro: ""
+  task_list: []
+  benefit_list: []
+
+cta:
+  primary: ""
+  secondary: ""
+  whatsapp_line: ""
+
+formatted_ad:
+  version_a: ""
+  version_b: ""
+  version_c: ""
+```
+
+RULES:
+1. All text MUST be in {language}
+2. Use {currency} for salary display
+3. Match risk_level: {risk_level}
+4. Keep total text under 200 characters
+5. Mobile-first formatting — use line breaks, not paragraphs
+6. Include WhatsApp CTA at the end
+7. Do NOT use forbidden words from review_risk.yaml
+8. Use local formatting for numbers and currency
+
+EXAMPLE INPUT:
+country: switzerland
+language: german
+style: official_hr
+offer: video_review
+risk_level: medium
+
+EXAMPLE OUTPUT (excerpt):
+headline:
+  primary: "Verdiene CHF 25/Stunde"
+  variant_1: "CHF 25/Stunde — Video-Bewerter gesucht"
+  variant_2: "Remote Job: CHF 25/Stunde als Video-Bewerter"

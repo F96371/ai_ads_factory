@@ -1,0 +1,119 @@
+# Creative Styles Database
+# Defines visual style parameters for each creative format
+
+# --- Official HR Style ---
+official_hr:
+  name: "Official HR Style"
+  description: "Corporate recruitment look — clean, trustworthy, professional"
+  background:
+    type: solid
+    colors: ["#FFFFFF", "#F8F9FA", "#F5F5F5"]
+    accent: ["#E60000", "#CC0000"]  # Swiss red
+  typography:
+    font_family: "sans-serif"
+    weight: "bold"
+    headline_size: "large"
+    body_size: "medium"
+    color: "#1A1A1A"
+  layout:
+    alignment: "centered"
+    spacing: "generous"
+    hierarchy: "salary → title → details → CTA"
+  elements:
+    - company_header
+    - job_title
+    - salary_highlight
+    - bullet_benefits
+    - cta_button
+  color_themes:
+    switzerland: ["#FF0000", "#FFFFFF"]
+    germany: ["#000000", "#FFCC00", "#FF0000"]
+    nigeria: ["#008751", "#FFFFFF"]
+    default: ["#1A73E8", "#FFFFFF"]
+
+# --- Task Style ---
+task_style:
+  name: "Task Style"
+  description: "Phone-focused, task-oriented — fast readability"
+  background:
+    type: "gradient or phone_mockup"
+    colors: ["#1A1A2E", "#16213E", "#0F3460"]
+    accent: ["#E94560", "#00FF88"]
+  typography:
+    font_family: "sans-serif"
+    weight: "bold"
+    headline_size: "xlarge"
+    body_size: "medium"
+    color: "#FFFFFF"
+  layout:
+    alignment: "left_heavy"
+    spacing: "tight"
+    hierarchy: "income → task_list → CTA"
+  elements:
+    - phone_frame
+    - income_badge
+    - task_checklist
+    - cta_button
+  phone_mockup: true
+
+# --- UGC Style ---
+ugc_style:
+  name: "UGC Style"
+  description: "User-generated content feel — casual, relatable, less ad-like"
+  background:
+    type: "screenshot or real_photo"
+    colors: ["natural", "warm"]
+    accent: ["soft"]
+  typography:
+    font_family: "system_default"
+    weight: "normal"
+    headline_size: "medium"
+    body_size: "small"
+    color: "#333333"
+  layout:
+    alignment: "casual"
+    spacing: "natural"
+    hierarchy: "message_bubble → income → reply"
+  elements:
+    - chat_bubble
+    - notification_badge
+    - comment_like
+    - share_button
+  screenshot_style: true
+
+# --- Announcement Style ---
+announcement_style:
+  name: "Announcement Style"
+  description: "Poster/megaphone feeling — large CTA, high contrast"
+  background:
+    type: "bold_solid or gradient"
+    colors: ["#FF0000", "#CC0000", "#8B0000"]
+    accent: ["#FFFFFF", "#FFD700"]
+  typography:
+    font_family: "sans-serif"
+    weight: "extra_bold"
+    headline_size: "xxlarge"
+    body_size: "large"
+    color: "#FFFFFF"
+  layout:
+    alignment: "centered"
+    spacing: "dramatic"
+    hierarchy: "ANNOUNCEMENT → salary → CTA"
+  elements:
+    - announcement_banner
+    - large_salary_number
+    - bold_cta
+    - country_flag
+  high_contrast: true
+
+# --- Image Generation Parameters ---
+image_gen_defaults:
+  platform: "TikTok"
+  ratio: "9:16"
+  resolution: "1080x1920"
+  format: "png"
+  style_prompts:
+    official_hr: "Clean corporate recruitment poster, white background, professional typography, salary highlighted, mobile-first layout, high trust aesthetic"
+    task_style: "Phone screen mockup showing task list, modern UI, income displayed prominently, dark theme, sleek design"
+    ugc_style: "Social media screenshot style, casual messaging interface, notification badges, authentic phone feel"
+    announcement_style: "Bold recruitment announcement poster, high contrast colors, large text, megaphone feeling, urgent but professional"

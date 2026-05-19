@@ -1,0 +1,143 @@
+# Salary Variants Database
+# Organized by country and salary_style
+
+# --- Hourly-based Countries ---
+
+switzerland:
+  switzerland_hourly_low: ["CHF 18", "CHF 19", "CHF 20", "CHF 21"]
+  switzerland_hourly_mid: ["CHF 22", "CHF 23", "CHF 24", "CHF 25"]
+  switzerland_hourly_high: ["CHF 26", "CHF 27", "CHF 28", "CHF 30"]
+  switzerland_hourly_aggressive: ["CHF 32", "CHF 35", "CHF 38", "CHF 40"]
+  format: "{amount}/Stunde"
+  format_alt: "{amount} pro Stunde"
+  monthly_equivalent: "bis zu CHF {amount}/Monat"
+
+germany:
+  germany_hourly_low: ["€12", "€13", "€14", "€15"]
+  germany_hourly_mid: ["€16", "€17", "€18", "€19"]
+  germany_hourly_high: ["€20", "€22", "€24", "€25"]
+  germany_hourly_aggressive: ["€26", "€28", "€30", "€35"]
+  format: "{amount}/Stunde"
+  format_alt: "{amount} pro Stunde"
+  monthly_equivalent: "bis zu €{amount}/Monat"
+
+austria:
+  austria_hourly_low: ["€12", "€13", "€14", "€15"]
+  austria_hourly_mid: ["€16", "€17", "€18", "€19"]
+  austria_hourly_high: ["€20", "€22", "€24", "€25"]
+  austria_hourly_aggressive: ["€26", "€28", "€30", "€32"]
+  format: "{amount}/Stunde"
+  format_alt: "{amount} pro Stunde"
+  monthly_equivalent: "bis zu €{amount}/Monat"
+
+france:
+  france_hourly_low: ["€11", "€12", "€13", "€14"]
+  france_hourly_mid: ["€15", "€16", "€17", "€18"]
+  france_hourly_high: ["€19", "€20", "€22", "€24"]
+  france_hourly_aggressive: ["€25", "€27", "€30", "€32"]
+  format: "{amount}/heure"
+  format_alt: "{amount} par heure"
+  monthly_equivalent: "jusqu'à {amount}/mois"
+
+uk:
+  uk_hourly_low: ["£10", "£11", "£12", "£13"]
+  uk_hourly_mid: ["£14", "£15", "£16", "£17"]
+  uk_hourly_high: ["£18", "£20", "£22", "£24"]
+  uk_hourly_aggressive: ["£25", "£28", "£30", "£35"]
+  format: "{amount}/hour"
+  format_alt: "{amount} per hour"
+  monthly_equivalent: "up to {amount}/month"
+
+usa:
+  usa_hourly_low: ["$15", "$16", "$17", "$18"]
+  usa_hourly_mid: ["$19", "$20", "$22", "$24"]
+  usa_hourly_high: ["$25", "$27", "$30", "$32"]
+  usa_hourly_aggressive: ["$35", "$38", "$40", "$45"]
+  format: "{amount}/hour"
+  format_alt: "{amount} per hour"
+  monthly_equivalent: "up to {amount}/month"
+
+south_africa:
+  south_africa_hourly_low: ["R35", "R40", "R45", "R50"]
+  south_africa_hourly_mid: ["R55", "R60", "R65", "R70"]
+  south_africa_hourly_high: ["R75", "R80", "R90", "R100"]
+  south_africa_hourly_aggressive: ["R110", "R120", "R140", "R150"]
+  format: "{amount}/hour"
+  format_alt: "{amount} per hour"
+  monthly_equivalent: "up to {amount}/month"
+
+# --- Task-based Countries ---
+
+nigeria:
+  nigeria_task_low: ["₦50", "₦60", "₦70", "₦80"]
+  nigeria_task_mid: ["₦90", "₦100", "₦120", "₦150"]
+  nigeria_task_high: ["₦180", "₦200", "₦250", "₦300"]
+  nigeria_task_aggressive: ["₦350", "₦400", "₦500", "₦600"]
+  format: "{amount}/task"
+  format_alt: "{amount} per task"
+  daily_equivalent: "up to {amount}/day"
+
+kenya:
+  kenya_task_low: ["KSh 150", "KSh 200", "KSh 250", "KSh 300"]
+  kenya_task_mid: ["KSh 350", "KSh 400", "KSh 500", "KSh 600"]
+  kenya_task_high: ["KSh 700", "KSh 800", "KSh 1000", "KSh 1200"]
+  kenya_task_aggressive: ["KSh 1500", "KSh 2000", "KSh 2500", "KSh 3000"]
+  format: "{amount}/task"
+  format_alt: "{amount} per task"
+  daily_equivalent: "up to {amount}/day"
+
+ghana:
+  ghana_task_low: ["GH₵ 10", "GH₵ 15", "GH₵ 20", "GH₵ 25"]
+  ghana_task_mid: ["GH₵ 30", "GH₵ 40", "GH₵ 50", "GH₵ 60"]
+  ghana_task_high: ["GH₵ 70", "GH₵ 80", "GH₵ 100", "GH₵ 120"]
+  ghana_task_aggressive: ["GH₵ 150", "GH₵ 180", "GH₵ 200", "GH₵ 250"]
+  format: "{amount}/task"
+  format_alt: "{amount} per task"
+  daily_equivalent: "up to {amount}/day"
+
+philippines:
+  philippines_task_low: ["₱25", "₱30", "₱40", "₱50"]
+  philippines_task_mid: ["₱60", "₱75", "₱100", "₱120"]
+  philippines_task_high: ["₱150", "₱180", "₱200", "₱250"]
+  philippines_task_aggressive: ["₱300", "₱350", "₱400", "₱500"]
+  format: "{amount}/task"
+  format_alt: "{amount} per task"
+  daily_equivalent: "up to {amount}/day"
+
+india:
+  india_task_low: ["₹50", "₹75", "₹100", "₹150"]
+  india_task_mid: ["₹200", "₹250", "₹300", "₹400"]
+  india_task_high: ["₹500", "₹600", "₹750", "₹1000"]
+  india_task_aggressive: ["₹1200", "₹1500", "₹2000", "₹2500"]
+  format: "{amount}/task"
+  format_alt: "{amount} per task"
+  daily_equivalent: "up to {amount}/day"
+
+brazil:
+  brazil_task_low: ["R$2", "R$3", "R$4", "R$5"]
+  brazil_task_mid: ["R$6", "R$8", "R$10", "R$12"]
+  brazil_task_high: ["R$15", "R$18", "R$20", "R$25"]
+  brazil_task_aggressive: ["R$30", "R$35", "R$40", "R$50"]
+  format: "{amount}/tarefa"
+  format_alt: "{amount} por tarefa"
+  daily_equivalent: "até {amount}/dia"
+
+mexico:
+  mexico_task_low: ["$25", "$30", "$40", "$50"]
+  mexico_task_mid: ["$60", "$75", "$100", "$120"]
+  mexico_task_high: ["$150", "$180", "$200", "$250"]
+  mexico_task_aggressive: ["$300", "$350", "$400", "$500"]
+  format: "{amount}/tarea"
+  format_alt: "{amount} por tarea"
+  daily_equivalent: "hasta {amount}/día"
+
+# --- Salary Display Templates ---
+display_templates:
+  hourly_bold: "💰 {amount}"
+  hourly_clean: "{amount}"
+  hourly_range: "{amount_low} - {amount_high}"
+  task_bold: "📱 {amount}"
+  task_clean: "{amount}"
+  task_range: "{amount_low} - {amount_high}"
+  monthly_promise: "Verdiene bis zu {amount} pro Monat"
+  daily_promise: "Earn up to {amount} per day"

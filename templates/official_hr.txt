@@ -1,0 +1,24 @@
+{label_recruitment} — {country_common_name}
+
+{label_position}: {job_title}
+{label_salary}: {salary_display}
+
+{label_tasks}:
+- {task_1}
+- {task_2}
+- {task_3}
+
+{label_benefits}:
+- {benefit_1}
+- {benefit_2}
+- {benefit_3}
+- {benefit_4}
+
+{label_requirements}:
+- {label_smartphone}
+- {label_internet}
+- {age_requirement}{label_years_old}
+
+{cta_button}
+
+WhatsApp: {whatsapp_link}

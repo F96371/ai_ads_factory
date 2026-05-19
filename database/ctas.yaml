@@ -1,0 +1,166 @@
+# CTA (Call to Action) Database
+# Organized by language and intensity level
+
+# --- English CTAs ---
+english:
+  safe:
+    - Apply Now
+    - Learn More
+    - Get Started
+    - Join Today
+    - Start Today
+    - Apply Here
+    - Click Here
+    - Sign Up
+    - Register Now
+    - Find Out More
+    - See Details
+    - Check Availability
+
+  medium:
+    - Apply Today
+    - Join Now
+    - Start Earning
+    - Begin Now
+    - Apply Below
+    - Claim Your Spot
+    - Get Started Now
+    - Secure Your Position
+    - Join Our Team
+    - Start Working Today
+    - Don't Wait
+
+  aggressive:
+    - APPLY NOW
+    - JOIN TODAY
+    - GET STARTED
+    - CLICK BELOW
+    - APPLY TODAY
+    - START NOW
+    - JOIN IMMEDIATELY
+    - DON'T MISS OUT
+    - LIMITED SPOTS
+    - ACT NOW
+    - HURRY
+    - CLAIM NOW
+    - REGISTER FAST
+
+  extreme:
+    - LAST CHANCE
+    - DON'T MISS THIS
+    - URGENT - APPLY NOW
+    - HURRY - LIMITED SPOTS
+    - FINAL CALL
+    - ONLY TODAY
+    - BEFORE IT'S GONE
+
+# --- German CTAs ---
+german:
+  safe:
+    - Jetzt bewerben
+    - Mehr erfahren
+    - Jetzt starten
+    - Heute beitreten
+    - Hier bewerben
+    - Jetzt registrieren
+    - Details ansehen
+
+  medium:
+    - Heute bewerben
+    - Jetzt einsteigen
+    - Jetzt verdienen
+    - Platz sichern
+    - Team beitreten
+    - Jetzt loslegen
+
+  aggressive:
+    - JETZT BEWERBEN
+    - HEUTE BEITRETEN
+    - JETZT STARTEN
+    - NICHT VERPASSEN
+    - BEGRENZTE PLÄTZE
+    - JETZT HANDELN
+    - SCHNELL SEIN
+
+# --- French CTAs ---
+french:
+  safe:
+    - Postulez maintenant
+    - En savoir plus
+    - Commencez maintenant
+    - Rejoignez aujourd'hui
+    - Postulez ici
+    - Inscrivez-vous
+    - Voir les détails
+
+  medium:
+    - Postulez aujourd'hui
+    - Commencez à gagner
+    - Rejoignez maintenant
+    - Sécurisez votre place
+    - Rejoignez l'équipe
+
+  aggressive:
+    - POSTULEZ MAINTENANT
+    - REJOIGNEZ AUJOURD'HUI
+    - COMMENCEZ MAINTENANT
+    - NE MANQUEZ PAS
+    - PLACES LIMITÉES
+    - AGISSEZ MAINTENANT
+
+# --- Portuguese CTAs ---
+portuguese:
+  safe:
+    - Candidate-se agora
+    - Saiba mais
+    - Comece agora
+    - Participe hoje
+    - Inscreva-se
+    - Veja detalhes
+
+  medium:
+    - Candidate-se hoje
+    - Comece a ganhar
+    - Garanta sua vaga
+    - Junte-se à equipe
+    - Comece já
+
+  aggressive:
+    - CANDIDATE-SE AGORA
+    - PARTICIPE HOJE
+    - COMECE AGORA
+    - NÃO PERCA
+    - VAGAS LIMITADAS
+    - AJA AGORA
+
+# --- Spanish CTAs ---
+spanish:
+  safe:
+    - Aplica ahora
+    - Más información
+    - Comienza ahora
+    - Únete hoy
+    - Regístrate
+    - Ver detalles
+
+  medium:
+    - Aplica hoy
+    - Empieza a ganar
+    - Asegura tu lugar
+    - Únete al equipo
+    - Empieza ya
+
+  aggressive:
+    - APLICA AHORA
+    - ÚNETE HOY
+    - COMIENZA AHORA
+    - NO TE LO PIERDAS
+    - CUPOS LIMITADOS
+    - ACTÚA AHORA
+
+# --- CTA Display Formats ---
+cta_formats:
+  simple: "{cta}"
+  bold: "{cta}"
+  caps: "{cta}"
+  whatsapp: "{cta} on WhatsApp"

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "task_schema_v1",
+  "title": "AI Ads Factory — TASK JSON Input Schema",
+  "description": "Input format for the AI Ads Execution Compiler System.",
+  "type": "object",
+  "required": ["country", "job_type", "goal"],
+  "properties": {
+    "task_id": {
+      "type": "string",
+      "description": "Optional — auto-generated as run_{timestamp} if absent."
+    },
+    "country": {
+      "type": "string",
+      "description": "Country key matching countries.yaml (e.g., 'nigeria', 'switzerland', 'brazil').",
+      "enum": [
+        "switzerland", "germany", "austria", "nigeria", "kenya", "ghana",
+        "south_africa", "philippines", "india", "brazil", "mexico",
+        "france", "uk", "usa"
+      ]
+    },
+    "job_type": {
+      "type": "string",
+      "description": "Offer category.",
+      "enum": ["video_tasks", "remote_tasks"]
+    },
+    "goal": {
+      "type": "string",
+      "description": "Campaign objective.",
+      "enum": ["whatsapp_leads", "conversions", "brand_awareness"]
+    },
+    "creative_style": {
+      "type": "string",
+      "description": "Visual style. Auto-selected from AB strategy if absent.",
+      "enum": ["official_hr", "task_style", "ugc_style", "announcement_style"]
+    },
+    "risk_level": {
+      "type": "string",
+      "description": "Compliance risk level. Defaults to 'medium' if absent.",
+      "enum": ["safe", "medium", "aggressive", "extreme"]
+    },
+    "ab_strategy": {
+      "type": "string",
+      "description": "A=Income/Task angle, B=Official/HR angle. Auto-classified if absent.",
+      "enum": ["A", "B"]
+    },
+    "variant_count": {
+      "type": "integer",
+      "description": "Number of ad copy variants to generate. Minimum 10. Defaults to 10.",
+      "minimum": 10,
+      "default": 10
+    },
+    "whatsapp_link": {
+      "type": "string",
+      "description": "WhatsApp redirect URL. Placeholder used if absent.",
+      "format": "uri"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Optional human notes for this run."
+    }
+  }
+}

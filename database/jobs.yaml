@@ -1,0 +1,164 @@
+# Jobs Database
+# Job titles organized by category and language
+
+# --- Video Task Jobs ---
+video_tasks:
+  english:
+    safe:
+      - Video Reviewer
+      - Content Reviewer
+      - Video Tester
+      - Content Moderator
+      - Video Analyst
+      - Content Evaluator
+      - Media Reviewer
+      - Digital Content Reviewer
+    medium:
+      - Video Content Specialist
+      - Media Quality Analyst
+      - Content Verification Agent
+      - Video Monitoring Assistant
+      - Digital Content Assessor
+    aggressive:
+      - Video Review Expert
+      - Senior Content Moderator
+      - Video Quality Controller
+      - Lead Content Reviewer
+
+  german:
+    safe:
+      - Video-Bewerter
+      - Inhaltsprüfer
+      - Video-Tester
+      - Content-Moderator
+      - Video-Analyst
+      - Medienbewerter
+    medium:
+      - Video-Content-Spezialist
+      - Medienqualitätsanalyst
+      - Inhaltsverifizierungsagent
+    aggressive:
+      - Video-Review-Experte
+      - Senior Content-Moderator
+
+  french:
+    safe:
+      - Évaluateur Vidéo
+      - Réviseur de Contenu
+      - Testeur Vidéo
+      - Modérateur de Contenu
+      - Analyste Vidéo
+    medium:
+      - Spécialiste Contenu Vidéo
+      - Analyste Qualité Média
+    aggressive:
+      - Expert Évaluation Vidéo
+      - Modérateur Senior
+
+  portuguese:
+    safe:
+      - Avaliador de Vídeos
+      - Revisor de Conteúdo
+      - Testador de Vídeos
+      - Moderador de Conteúdo
+      - Analista de Vídeos
+    medium:
+      - Especialista em Conteúdo de Vídeo
+    aggressive:
+      - Especialista Sênior em Vídeos
+
+  spanish:
+    safe:
+      - Evaluador de Videos
+      - Revisor de Contenido
+      - Probador de Videos
+      - Moderador de Contenido
+      - Analista de Videos
+    medium:
+      - Especialista en Contenido de Video
+    aggressive:
+      - Experto en Revisión de Videos
+
+# --- Remote Task Jobs ---
+remote_tasks:
+  english:
+    safe:
+      - Online Assistant
+      - Remote Worker
+      - Social Media Assistant
+      - Data Entry Clerk
+      - Online Support Agent
+      - Virtual Assistant
+      - Digital Assistant
+      - Remote Support
+    medium:
+      - Remote Operations Assistant
+      - Digital Support Specialist
+      - Online Task Coordinator
+      - Virtual Team Member
+    aggressive:
+      - Senior Online Assistant
+      - Lead Remote Coordinator
+      - Remote Team Leader
+
+  german:
+    safe:
+      - Online-Assistent
+      - Remote-Mitarbeiter
+      - Social-Media-Assistent
+      - Dateneingabe-Mitarbeiter
+      - Online-Support-Agent
+      - Virtueller Assistent
+    medium:
+      - Remote-Operations-Assistent
+      - Digitaler Support-Spezialist
+    aggressive:
+      - Senior Online-Assistent
+
+  french:
+    safe:
+      - Assistant en Ligne
+      - Travailleur à Distance
+      - Assistant Réseaux Sociaux
+      - Agent de Support en Ligne
+      - Assistant Virtuel
+    medium:
+      - Assistant Opérationnel à Distance
+    aggressive:
+      - Assistant en Ligne Senior
+
+  portuguese:
+    safe:
+      - Assistente Online
+      - Trabalhador Remoto
+      - Assistente de Redes Sociais
+      - Agente de Suporte Online
+      - Assistente Virtual
+    medium:
+      - Assistente de Operações Remotas
+    aggressive:
+      - Assistente Online Sênior
+
+  spanish:
+    safe:
+      - Asistente en Línea
+      - Trabajador Remoto
+      - Asistente de Redes Sociales
+      - Agente de Soporte en Línea
+      - Asistente Virtual
+    medium:
+      - Asistente de Operaciones Remotas
+    aggressive:
+      - Asistente en Línea Senior
+
+# --- Generic / Flexible Job Titles ---
+generic:
+  english:
+    - Flexible Worker
+    - Task Partner
+    - Content Partner
+    - Digital Collaborator
+    - Mobile Worker
+    - Home-Based Worker
+    - Freelance Reviewer
+    - Independent Contractor

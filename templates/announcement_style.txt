@@ -1,0 +1,16 @@
+{label_now_hiring_in} {country_common_name_upper}
+
+{label_we_are_hiring}: {job_title}
+
+{salary_display}
+
+{task_summary}
+{benefit_1}
+{benefit_2}
+
+{urgency_text}
+
+{cta_button}
+
+{label_apply_whatsapp}
+{whatsapp_link}

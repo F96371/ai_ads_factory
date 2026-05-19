@@ -1,0 +1,12 @@
+I found this online gig
+
+{task_summary}
+
+{salary_display} — already got paid
+
+{benefit_1}
+{benefit_2}
+
+{cta_button} if you want in
+
+{whatsapp_link}

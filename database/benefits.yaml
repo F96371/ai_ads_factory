@@ -1,0 +1,212 @@
+# Benefits Database
+# Organized by language and intensity level
+
+# --- English Benefits ---
+english:
+  safe:
+    - Flexible working hours
+    - Remote work opportunity
+    - Work from anywhere
+    - No experience required
+    - Part-time available
+    - Work independently
+    - Simple tasks
+    - Easy to learn
+    - Start immediately
+    - Regular payments
+    - Mobile-friendly work
+    - Choose your own hours
+
+  medium:
+    - Competitive income
+    - Performance bonuses
+    - Quick payouts
+    - Weekly payments
+    - Growth opportunities
+    - Skill development
+    - Supportive team
+    - Training provided
+    - Career advancement
+    - Stable income stream
+
+  aggressive:
+    - High earning potential
+    - Unlimited income
+    - Fast cash
+    - Earn daily
+    - Instant payouts
+    - Top performers earn more
+    - Lucrative opportunity
+    - Premium rates
+    - Cash bonuses
+    - Rapid growth
+
+  extreme:
+    - Get rich quick
+    - Life-changing income
+    - Financial freedom
+    - Make money fast
+    - Passive income
+    - Quit your job
+    - Become your own boss
+    - Secrets to wealth
+
+# --- German Benefits ---
+german:
+  safe:
+    - Flexible Arbeitszeiten
+    - Remote-Arbeit möglich
+    - Arbeiten von überall
+    - Keine Erfahrung nötig
+    - Teilzeit verfügbar
+    - Unabhängiges Arbeiten
+    - Einfache Aufgaben
+    - Leicht zu lernen
+    - Sofortiger Start
+    - Regelmäßige Zahlungen
+    - Handyfreundliche Arbeit
+    - Freie Zeiteinteilung
+
+  medium:
+    - Wettbewerbsfähiges Einkommen
+    - Leistungsboni
+    - Schnelle Auszahlungen
+    - Wöchentliche Zahlungen
+    - Entwicklungsmöglichkeiten
+    - Kompetenzentwicklung
+    - Unterstützendes Team
+    - Schulung vorhanden
+    - Karrierechancen
+    - Stabiles Einkommen
+
+  aggressive:
+    - Hohes Verdienstpotenzial
+    - Unbegrenztes Einkommen
+    - Schnelles Geld
+    - Täglich verdienen
+    - Sofortige Auszahlungen
+    - Top-Performer verdienen mehr
+    - Lukrative Gelegenheit
+    - Premium-Raten
+    - Bargeld-Boni
+    - Schnelles Wachstum
+
+# --- French Benefits ---
+french:
+  safe:
+    - Horaires flexibles
+    - Travail à distance
+    - Travaillez de partout
+    - Aucune expérience requise
+    - Temps partiel disponible
+    - Travail indépendant
+    - Tâches simples
+    - Facile à apprendre
+    - Démarrage immédiat
+    - Paiements réguliers
+    - Convivial pour mobile
+    - Choisissez vos horaires
+
+  medium:
+    - Revenu compétitif
+    - Primes de performance
+    - Paiements rapides
+    - Paiements hebdomadaires
+    - Opportunités de croissance
+    - Développement des compétences
+    - Équipe solidaire
+    - Formation fournie
+    - Avancement professionnel
+    - Revenu stable
+
+  aggressive:
+    - Potentiel de gain élevé
+    - Revenu illimité
+    - Argent rapide
+    - Gagnez quotidiennement
+    - Paiements instantanés
+    - Les meilleurs gagnent plus
+    - Opportunité lucrative
+    - Tarifs premium
+    - Bonus en espèces
+    - Croissance rapide
+
+# --- Portuguese Benefits ---
+portuguese:
+  safe:
+    - Horários flexíveis
+    - Trabalho remoto
+    - Trabalhe de qualquer lugar
+    - Sem experiência necessária
+    - Meio período disponível
+    - Trabalho independente
+    - Tarefas simples
+    - Fácil de aprender
+    - Comece imediatamente
+    - Pagamentos regulares
+    - Compatível com celular
+    - Escolha seus horários
+
+  medium:
+    - Renda competitiva
+    - Bônus de desempenho
+    - Pagamentos rápidos
+    - Pagamentos semanais
+    - Oportunidades de crescimento
+    - Desenvolvimento de habilidades
+    - Equipe de apoio
+    - Treinamento fornecido
+    - Avanço na carreira
+    - Renda estável
+
+  aggressive:
+    - Alto potencial de ganhos
+    - Renda ilimitada
+    - Dinheiro rápido
+    - Ganhe diariamente
+    - Pagamentos instantâneos
+    - Melhores ganham mais
+    - Oportunidade lucrativa
+    - Taxas premium
+    - Bônus em dinheiro
+    - Crescimento rápido
+
+# --- Spanish Benefits ---
+spanish:
+  safe:
+    - Horarios flexibles
+    - Trabajo remoto
+    - Trabaja desde cualquier lugar
+    - Sin experiencia necesaria
+    - Medio tiempo disponible
+    - Trabajo independiente
+    - Tareas sencillas
+    - Fácil de aprender
+    - Comienza inmediatamente
+    - Pagos regulares
+    - Compatible con móvil
+    - Elige tus horarios
+
+  medium:
+    - Ingreso competitivo
+    - Bonos por rendimiento
+    - Pagos rápidos
+    - Pagos semanales
+    - Oportunidades de crecimiento
+    - Desarrollo de habilidades
+    - Equipo de apoyo
+    - Capacitación incluida
+    - Avance profesional
+    - Ingreso estable
+
+  aggressive:
+    - Alto potencial de ganancias
+    - Ingreso ilimitado
+    - Dinero rápido
+    - Gana diariamente
+    - Pagos instantáneos
+    - Los mejores ganan más
+    - Oportunidad lucrativa
+    - Tarifas premium
+    - Bonos en efectivo
+    - Crecimiento rápido

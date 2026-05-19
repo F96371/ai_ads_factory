@@ -1,0 +1,100 @@
+# Countries Database
+# Format: country_code -> { language, currency, salary_style, locale, common_name }
+
+switzerland:
+  language: german
+  currency: CHF
+  salary_style: hourly
+  locale: de-CH
+  common_name: Schweiz
+
+germany:
+  language: german
+  currency: EUR
+  salary_style: hourly
+  locale: de-DE
+  common_name: Deutschland
+
+austria:
+  language: german
+  currency: EUR
+  salary_style: hourly
+  locale: de-AT
+  common_name: Osterreich
+
+nigeria:
+  language: english
+  currency: NGN
+  salary_style: task_based
+  locale: en-NG
+  common_name: Nigeria
+
+kenya:
+  language: english
+  currency: KES
+  salary_style: task_based
+  locale: en-KE
+  common_name: Kenya
+
+ghana:
+  language: english
+  currency: GHS
+  salary_style: task_based
+  locale: en-GH
+  common_name: Ghana
+
+south_africa:
+  language: english
+  currency: ZAR
+  salary_style: hourly
+  locale: en-ZA
+  common_name: South Africa
+
+philippines:
+  language: english
+  currency: PHP
+  salary_style: task_based
+  locale: en-PH
+  common_name: Philippines
+
+india:
+  language: english
+  currency: INR
+  salary_style: task_based
+  locale: en-IN
+  common_name: India
+
+brazil:
+  language: portuguese
+  currency: BRL
+  salary_style: task_based
+  locale: pt-BR
+  common_name: Brasil
+
+mexico:
+  language: spanish
+  currency: MXN
+  salary_style: task_based
+  locale: es-MX
+  common_name: Mexico
+
+france:
+  language: french
+  currency: EUR
+  salary_style: hourly
+  locale: fr-FR
+  common_name: France
+
+uk:
+  language: english
+  currency: GBP
+  salary_style: hourly
+  locale: en-GB
+  common_name: United Kingdom
+
+usa:
+  language: english
+  currency: USD
+  salary_style: hourly
+  locale: en-US
+  common_name: United States
